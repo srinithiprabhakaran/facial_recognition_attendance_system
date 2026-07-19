@@ -1,0 +1,909 @@
+2025-12-09 10:23:41.322 [main] INFO  storage.DatabaseManager - Connected to database: jdbc:mysql://localhost:3306/facialrecognizationattendancesystem?useSSL=false&serverTimezone=UTC
+2025-12-09 10:23:41.368 [main] INFO  storage.DatabaseManager - Database initialized successfully
+2025-12-09 10:23:44.517 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Successfully loaded Haar cascade from: haarcascade_frontalface_alt.xml
+2025-12-09 10:23:44.698 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Model loaded from: data/lbph_model.yml
+2025-12-09 10:23:44.740 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Dummy model initialized to prevent prediction errors
+2025-12-09 10:23:44.741 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Face recognition engine initialized successfully
+2025-12-09 10:23:44.808 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Loaded enrolled user: harish (ID: 1)
+2025-12-09 10:23:44.809 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Loaded enrolled user: srinithi (ID: bit121)
+2025-12-09 10:23:44.810 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Loaded enrolled user: Theshiya (ID: bit117)
+2025-12-09 10:23:44.811 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Loaded enrolled user: Vishali (ID: BIT124)
+2025-12-09 10:23:44.811 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Loaded 4 enrolled users from database
+2025-12-09 10:23:44.827 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Successfully retrained model with 4 users
+2025-12-09 10:23:44.878 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Model saved to: data/lbph_model.yml
+2025-12-09 10:23:44.879 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Saved trained recognizer model to data/lbph_model.yml
+2025-12-09 10:23:44.879 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Retrained recognizer with persisted users (4 users)
+2025-12-09 10:23:44.881 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Initializing webcam...
+2025-12-09 10:23:46.659 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Successfully opened camera at index: 0
+2025-12-09 10:23:48.886 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:49.352 [Preview-Thread] DEBUG core.FaceRecognitionEngine - No faces found with standard parameters, trying relaxed detection...
+2025-12-09 10:23:49.459 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 0 valid faces in image (640x480 pixels)
+2025-12-09 10:23:49.619 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:49.834 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 128x128 at (341, 187)
+2025-12-09 10:23:49.835 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:49.954 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:50.118 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 131x131 at (327, 189)
+2025-12-09 10:23:50.118 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:50.225 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:50.425 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 144x144 at (317, 178)
+2025-12-09 10:23:50.425 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:50.529 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:50.721 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 154x154 at (305, 164)
+2025-12-09 10:23:50.721 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:50.834 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:51.060 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 80x80 at (287, 229)
+2025-12-09 10:23:51.060 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 165x165 at (244, 157)
+2025-12-09 10:23:51.060 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:51.235 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 80x80 at (287, 229)
+2025-12-09 10:23:51.236 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 165x165 at (244, 157)
+2025-12-09 10:23:51.236 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:51.243 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 108.09762576977654
+2025-12-09 10:23:51.335 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:51.500 [Preview-Thread] DEBUG core.FaceRecognitionEngine - No faces found with standard parameters, trying relaxed detection...
+2025-12-09 10:23:51.573 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 39x39 at (574, 313)
+2025-12-09 10:23:51.573 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 41x41 at (448, 362)
+2025-12-09 10:23:51.573 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:51.667 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:51.846 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 161x161 at (40, 154)
+2025-12-09 10:23:51.847 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:51.942 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:52.102 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 182x182 at (6, 135)
+2025-12-09 10:23:52.103 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 40x40 at (365, 369)
+2025-12-09 10:23:52.103 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:52.365 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:52.545 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 26x26
+2025-12-09 10:23:52.545 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 27x27
+2025-12-09 10:23:52.545 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 36x36 at (482, 323)
+2025-12-09 10:23:52.545 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 166x166 at (5, 171)
+2025-12-09 10:23:52.545 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:52.638 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:52.833 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 26x26
+2025-12-09 10:23:52.834 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 36x36 at (483, 323)
+2025-12-09 10:23:52.834 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 114x114 at (182, 148)
+2025-12-09 10:23:52.834 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:52.930 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:53.125 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 23x23
+2025-12-09 10:23:53.125 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 49x49 at (450, 233)
+2025-12-09 10:23:53.126 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:53.273 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 49x49 at (450, 233)
+2025-12-09 10:23:53.273 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 23x23
+2025-12-09 10:23:53.273 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:53.274 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 131.780764177229
+2025-12-09 10:23:53.364 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:53.561 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 33x33 at (138, 164)
+2025-12-09 10:23:53.561 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (482, 316)
+2025-12-09 10:23:53.561 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:53.656 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:53.847 [Preview-Thread] DEBUG core.FaceRecognitionEngine - No faces found with standard parameters, trying relaxed detection...
+2025-12-09 10:23:53.927 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 106x106 at (111, 138)
+2025-12-09 10:23:53.928 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:54.034 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:54.222 [Preview-Thread] DEBUG core.FaceRecognitionEngine - No faces found with standard parameters, trying relaxed detection...
+2025-12-09 10:23:54.277 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 52x52 at (440, 206)
+2025-12-09 10:23:54.277 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:54.369 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:54.559 [Preview-Thread] DEBUG core.FaceRecognitionEngine - No faces found with standard parameters, trying relaxed detection...
+2025-12-09 10:23:54.622 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 0 valid faces in image (640x480 pixels)
+2025-12-09 10:23:54.743 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:54.933 [Preview-Thread] DEBUG core.FaceRecognitionEngine - No faces found with standard parameters, trying relaxed detection...
+2025-12-09 10:23:55.008 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 0 valid faces in image (640x480 pixels)
+2025-12-09 10:23:55.140 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:55.339 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (351, 274)
+2025-12-09 10:23:55.339 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:55.468 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (351, 274)
+2025-12-09 10:23:55.468 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:55.469 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 148.50587697135555
+2025-12-09 10:23:55.559 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:55.758 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 177x177 at (271, 207)
+2025-12-09 10:23:55.758 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 98x98 at (510, 285)
+2025-12-09 10:23:55.758 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:55.938 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:56.138 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (225, 356)
+2025-12-09 10:23:56.138 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 173x173 at (289, 230)
+2025-12-09 10:23:56.138 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 94x94 at (519, 305)
+2025-12-09 10:23:56.138 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:23:56.236 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:56.431 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 36x36 at (224, 356)
+2025-12-09 10:23:56.431 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 171x171 at (302, 229)
+2025-12-09 10:23:56.431 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 94x94 at (520, 307)
+2025-12-09 10:23:56.431 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:23:56.524 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:56.715 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 169x169 at (296, 190)
+2025-12-09 10:23:56.716 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 91x91 at (505, 268)
+2025-12-09 10:23:56.716 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:56.822 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:57.053 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 181x181 at (275, 149)
+2025-12-09 10:23:57.053 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 75x75 at (464, 230)
+2025-12-09 10:23:57.053 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (187, 269)
+2025-12-09 10:23:57.054 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:23:57.150 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:57.364 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 175x175 at (314, 176)
+2025-12-09 10:23:57.364 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 103x103 at (461, 251)
+2025-12-09 10:23:57.364 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:57.541 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 103x103 at (461, 251)
+2025-12-09 10:23:57.541 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 175x175 at (314, 176)
+2025-12-09 10:23:57.541 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:57.543 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 108.71850672608923
+2025-12-09 10:23:57.633 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:57.844 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (328, 299)
+2025-12-09 10:23:57.844 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 172x172 at (397, 181)
+2025-12-09 10:23:57.844 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:57.957 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:58.163 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (336, 281)
+2025-12-09 10:23:58.163 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 51x51 at (233, 150)
+2025-12-09 10:23:58.163 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 173x173 at (398, 162)
+2025-12-09 10:23:58.164 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:23:58.327 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:58.539 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 69x69 at (321, 189)
+2025-12-09 10:23:58.539 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 167x167 at (378, 152)
+2025-12-09 10:23:58.539 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 88x88 at (520, 227)
+2025-12-09 10:23:58.539 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:23:58.631 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:58.819 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (289, 284)
+2025-12-09 10:23:58.819 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 174x174 at (363, 163)
+2025-12-09 10:23:58.819 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:58.916 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:59.133 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 33x33 at (261, 300)
+2025-12-09 10:23:59.134 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 165x165 at (351, 185)
+2025-12-09 10:23:59.134 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 65x65 at (493, 234)
+2025-12-09 10:23:59.134 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:23:59.228 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:59.412 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 169x169 at (365, 186)
+2025-12-09 10:23:59.412 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:59.559 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 169x169 at (365, 186)
+2025-12-09 10:23:59.559 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:23:59.561 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 106.62260102190581
+2025-12-09 10:23:59.651 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:23:59.855 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (365, 309)
+2025-12-09 10:23:59.855 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 178x178 at (419, 189)
+2025-12-09 10:23:59.855 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:23:59.948 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:00.153 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (356, 312)
+2025-12-09 10:24:00.153 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 179x179 at (415, 195)
+2025-12-09 10:24:00.153 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:00.244 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:00.450 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (323, 310)
+2025-12-09 10:24:00.451 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 176x176 at (380, 196)
+2025-12-09 10:24:00.451 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:00.542 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:00.746 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (284, 318)
+2025-12-09 10:24:00.746 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (544, 354)
+2025-12-09 10:24:00.746 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 167x167 at (354, 211)
+2025-12-09 10:24:00.747 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:24:00.841 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:01.043 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (270, 322)
+2025-12-09 10:24:01.043 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 176x176 at (353, 211)
+2025-12-09 10:24:01.043 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:01.137 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:01.326 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (274, 325)
+2025-12-09 10:24:01.326 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (393, 211)
+2025-12-09 10:24:01.326 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:01.475 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (274, 325)
+2025-12-09 10:24:01.475 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (393, 211)
+2025-12-09 10:24:01.475 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:01.476 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 103.91951286688081
+2025-12-09 10:24:01.565 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:01.756 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (275, 325)
+2025-12-09 10:24:01.756 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 199x199 at (386, 209)
+2025-12-09 10:24:01.756 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:01.863 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:02.052 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 219x219 at (355, 179)
+2025-12-09 10:24:02.052 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:02.144 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:02.326 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 226x226 at (346, 109)
+2025-12-09 10:24:02.326 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:02.451 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:02.639 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 240x240 at (340, 20)
+2025-12-09 10:24:02.639 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:02.733 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:02.920 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 233x233 at (336, 45)
+2025-12-09 10:24:02.921 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:03.057 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:03.184 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 202x202 at (353, 74)
+2025-12-09 10:24:03.184 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:03.313 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 202x202 at (353, 74)
+2025-12-09 10:24:03.313 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:03.316 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 107.65046920649418
+2025-12-09 10:24:03.459 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:03.625 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 48x48 at (280, 321)
+2025-12-09 10:24:03.625 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 187x187 at (361, 68)
+2025-12-09 10:24:03.625 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (276, 201)
+2025-12-09 10:24:03.625 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:24:03.735 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:03.897 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 182x182 at (362, 60)
+2025-12-09 10:24:03.897 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:03.992 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:04.198 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 43x43 at (285, 314)
+2025-12-09 10:24:04.198 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 181x181 at (366, 55)
+2025-12-09 10:24:04.198 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:04.327 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:04.545 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 46x46 at (286, 312)
+2025-12-09 10:24:04.545 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 185x185 at (370, 58)
+2025-12-09 10:24:04.545 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (275, 195)
+2025-12-09 10:24:04.545 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:24:04.658 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:04.849 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 183x183 at (371, 61)
+2025-12-09 10:24:04.850 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (274, 195)
+2025-12-09 10:24:04.850 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:04.943 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:05.130 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 48x48 at (282, 312)
+2025-12-09 10:24:05.130 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 184x184 at (372, 62)
+2025-12-09 10:24:05.130 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:05.266 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 48x48 at (282, 312)
+2025-12-09 10:24:05.267 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 184x184 at (372, 62)
+2025-12-09 10:24:05.267 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:05.269 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 101.26442946841381
+2025-12-09 10:24:05.499 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:05.683 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 47x47 at (284, 310)
+2025-12-09 10:24:05.683 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 188x188 at (370, 59)
+2025-12-09 10:24:05.683 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 33x33 at (276, 192)
+2025-12-09 10:24:05.683 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:24:05.776 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:05.986 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 183x183 at (371, 61)
+2025-12-09 10:24:05.986 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 42x42 at (285, 313)
+2025-12-09 10:24:05.986 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:06.134 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:06.331 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 22x22
+2025-12-09 10:24:06.331 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 45x45 at (285, 310)
+2025-12-09 10:24:06.331 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 180x180 at (371, 63)
+2025-12-09 10:24:06.331 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:06.468 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:06.660 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 44x44 at (285, 310)
+2025-12-09 10:24:06.660 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 184x184 at (369, 62)
+2025-12-09 10:24:06.660 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (273, 190)
+2025-12-09 10:24:06.660 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:24:06.752 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:06.947 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 46x46 at (281, 311)
+2025-12-09 10:24:06.948 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 195x195 at (364, 60)
+2025-12-09 10:24:06.948 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (274, 192)
+2025-12-09 10:24:06.948 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:24:07.064 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:07.258 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 192x192 at (368, 61)
+2025-12-09 10:24:07.258 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (273, 191)
+2025-12-09 10:24:07.259 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:07.396 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 192x192 at (368, 61)
+2025-12-09 10:24:07.397 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (273, 191)
+2025-12-09 10:24:07.397 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:07.398 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 99.05217055113206
+2025-12-09 10:24:07.545 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:07.751 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (374, 62)
+2025-12-09 10:24:07.751 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (273, 191)
+2025-12-09 10:24:07.751 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:07.895 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:08.093 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 193x193 at (374, 62)
+2025-12-09 10:24:08.093 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (274, 192)
+2025-12-09 10:24:08.093 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:08.185 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:08.385 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 188x188 at (375, 64)
+2025-12-09 10:24:08.385 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 36x36 at (273, 190)
+2025-12-09 10:24:08.385 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:08.534 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:08.735 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 187x187 at (371, 67)
+2025-12-09 10:24:08.736 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (273, 191)
+2025-12-09 10:24:08.736 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:08.870 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:09.028 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 191x191 at (370, 66)
+2025-12-09 10:24:09.028 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (274, 192)
+2025-12-09 10:24:09.029 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:09.365 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:09.540 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 49x49 at (283, 308)
+2025-12-09 10:24:09.540 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 187x187 at (374, 66)
+2025-12-09 10:24:09.540 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 36x36 at (273, 190)
+2025-12-09 10:24:09.540 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:24:09.677 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 49x49 at (283, 308)
+2025-12-09 10:24:09.678 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 187x187 at (374, 66)
+2025-12-09 10:24:09.678 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 36x36 at (273, 190)
+2025-12-09 10:24:09.678 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:24:09.680 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 100.42385043731701
+2025-12-09 10:24:09.772 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:09.957 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 196x196 at (368, 69)
+2025-12-09 10:24:09.957 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (273, 191)
+2025-12-09 10:24:09.957 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:10.066 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:10.244 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 189x189 at (373, 76)
+2025-12-09 10:24:10.245 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (274, 192)
+2025-12-09 10:24:10.245 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:10.341 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:10.533 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 45x45 at (284, 312)
+2025-12-09 10:24:10.534 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 188x188 at (375, 78)
+2025-12-09 10:24:10.534 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (274, 192)
+2025-12-09 10:24:10.534 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 3 valid faces in image (640x480 pixels)
+2025-12-09 10:24:10.677 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:10.883 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (391, 76)
+2025-12-09 10:24:10.883 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:10.974 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:11.178 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 187x187 at (403, 75)
+2025-12-09 10:24:11.178 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 33x33 at (276, 195)
+2025-12-09 10:24:11.178 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:11.269 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:11.472 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (403, 74)
+2025-12-09 10:24:11.472 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 33x33 at (276, 195)
+2025-12-09 10:24:11.472 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:11.603 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (403, 74)
+2025-12-09 10:24:11.603 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 33x33 at (276, 195)
+2025-12-09 10:24:11.603 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:11.605 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 108.1649835235507
+2025-12-09 10:24:11.736 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:11.941 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 184x184 at (422, 75)
+2025-12-09 10:24:11.942 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 33x33 at (276, 195)
+2025-12-09 10:24:11.942 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:12.068 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:12.265 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 184x184 at (416, 77)
+2025-12-09 10:24:12.265 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (275, 194)
+2025-12-09 10:24:12.265 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:12.357 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:12.567 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (418, 77)
+2025-12-09 10:24:12.568 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:12.666 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:12.866 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 183x183 at (426, 76)
+2025-12-09 10:24:12.866 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:12.958 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:13.140 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (422, 75)
+2025-12-09 10:24:13.140 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:13.264 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:13.440 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 189x189 at (405, 80)
+2025-12-09 10:24:13.440 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:13.584 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 189x189 at (405, 80)
+2025-12-09 10:24:13.584 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:13.586 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 111.71149728886134
+2025-12-09 10:24:13.750 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:13.928 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 196x196 at (385, 92)
+2025-12-09 10:24:13.928 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:14.070 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:14.222 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 192x192 at (385, 99)
+2025-12-09 10:24:14.222 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:14.340 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:14.518 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 220x220 at (372, 104)
+2025-12-09 10:24:14.519 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:14.615 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:14.755 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 205x205 at (391, 136)
+2025-12-09 10:24:14.755 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:14.949 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:15.098 [Preview-Thread] DEBUG core.FaceRecognitionEngine - No faces found with standard parameters, trying relaxed detection...
+2025-12-09 10:24:15.174 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 23x23
+2025-12-09 10:24:15.174 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 0 valid faces in image (640x480 pixels)
+2025-12-09 10:24:15.282 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:15.420 [Preview-Thread] DEBUG core.FaceRecognitionEngine - No faces found with standard parameters, trying relaxed detection...
+2025-12-09 10:24:15.494 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 0 valid faces in image (640x480 pixels)
+2025-12-09 10:24:15.643 [Preview-Thread] DEBUG core.FaceRecognitionEngine - No faces found with standard parameters, trying relaxed detection...
+2025-12-09 10:24:15.712 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 0 valid faces in image (640x480 pixels)
+2025-12-09 10:24:15.713 [Preview-Thread] DEBUG core.FaceRecognitionEngine - No faces detected in recognition frame
+2025-12-09 10:24:15.813 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:16.017 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 204x204 at (430, 77)
+2025-12-09 10:24:16.017 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:16.145 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:16.318 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 195x195 at (426, 63)
+2025-12-09 10:24:16.318 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:16.487 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:16.639 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 195x195 at (409, 65)
+2025-12-09 10:24:16.639 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:16.746 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:16.920 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 195x195 at (394, 72)
+2025-12-09 10:24:16.920 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (284, 317)
+2025-12-09 10:24:16.920 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:17.014 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:17.210 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 198x198 at (391, 76)
+2025-12-09 10:24:17.211 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:17.349 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:17.552 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 194x194 at (401, 75)
+2025-12-09 10:24:17.552 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:17.700 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 194x194 at (401, 75)
+2025-12-09 10:24:17.700 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:17.703 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 109.02833095039222
+2025-12-09 10:24:17.811 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:18.006 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 195x195 at (414, 66)
+2025-12-09 10:24:18.007 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:18.146 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:18.302 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 193x193 at (419, 64)
+2025-12-09 10:24:18.303 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:18.406 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:18.561 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 196x196 at (420, 64)
+2025-12-09 10:24:18.561 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:18.658 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:18.816 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 193x193 at (418, 68)
+2025-12-09 10:24:18.816 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:18.946 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:19.079 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 195x195 at (416, 72)
+2025-12-09 10:24:19.079 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 23x23
+2025-12-09 10:24:19.079 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (275, 194)
+2025-12-09 10:24:19.079 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:19.174 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:19.338 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 194x194 at (413, 75)
+2025-12-09 10:24:19.338 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (275, 194)
+2025-12-09 10:24:19.339 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:19.478 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 194x194 at (413, 75)
+2025-12-09 10:24:19.478 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (275, 194)
+2025-12-09 10:24:19.478 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:19.484 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 115.14155337163686
+2025-12-09 10:24:19.622 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:19.811 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 202x202 at (398, 83)
+2025-12-09 10:24:19.811 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 33x33 at (275, 195)
+2025-12-09 10:24:19.811 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:19.960 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:20.115 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 203x203 at (391, 85)
+2025-12-09 10:24:20.115 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:20.219 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:20.409 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 194x194 at (394, 90)
+2025-12-09 10:24:20.409 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:20.549 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:20.759 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 188x188 at (393, 98)
+2025-12-09 10:24:20.759 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (276, 194)
+2025-12-09 10:24:20.759 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:20.850 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:20.994 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 194x194 at (385, 95)
+2025-12-09 10:24:20.994 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:21.157 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:21.326 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 191x191 at (394, 93)
+2025-12-09 10:24:21.326 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:21.474 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 191x191 at (394, 93)
+2025-12-09 10:24:21.475 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:21.476 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 111.79754712936473
+2025-12-09 10:24:21.623 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:21.824 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 195x195 at (411, 86)
+2025-12-09 10:24:21.824 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:21.958 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:22.163 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 201x201 at (403, 84)
+2025-12-09 10:24:22.164 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:22.257 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:22.470 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 192x192 at (406, 86)
+2025-12-09 10:24:22.470 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:22.616 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:22.838 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 197x197 at (409, 83)
+2025-12-09 10:24:22.839 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:22.950 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:23.155 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 195x195 at (417, 83)
+2025-12-09 10:24:23.155 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:23.247 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:23.458 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 197x197 at (421, 81)
+2025-12-09 10:24:23.459 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:23.595 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 197x197 at (421, 81)
+2025-12-09 10:24:23.596 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:23.597 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 10, Confidence: 110.7643598318413
+2025-12-09 10:24:23.748 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:23.957 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 200x200 at (400, 79)
+2025-12-09 10:24:23.957 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:24.051 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:24.235 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 200x200 at (408, 81)
+2025-12-09 10:24:24.235 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 28x28
+2025-12-09 10:24:24.235 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:24.361 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:24.558 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 202x202 at (411, 76)
+2025-12-09 10:24:24.558 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:24.651 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:24.847 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 197x197 at (345, 53)
+2025-12-09 10:24:24.847 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:24.949 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:25.156 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (339, 52)
+2025-12-09 10:24:25.156 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:25.248 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:25.466 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 183x183 at (342, 55)
+2025-12-09 10:24:25.466 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:25.624 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 183x183 at (342, 55)
+2025-12-09 10:24:25.625 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:25.626 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 11, Confidence: 105.32701446124355
+2025-12-09 10:24:25.763 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:25.968 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 202x202 at (423, 68)
+2025-12-09 10:24:25.968 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 25x25
+2025-12-09 10:24:25.968 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:26.064 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:26.269 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 199x199 at (431, 74)
+2025-12-09 10:24:26.269 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 23x23
+2025-12-09 10:24:26.269 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:26.362 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:26.558 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 193x193 at (435, 77)
+2025-12-09 10:24:26.558 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 23x23
+2025-12-09 10:24:26.558 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 23x23
+2025-12-09 10:24:26.558 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:26.865 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:27.066 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 191x191 at (439, 79)
+2025-12-09 10:24:27.066 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 22x22
+2025-12-09 10:24:27.066 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:27.159 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:27.365 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 195x195 at (437, 79)
+2025-12-09 10:24:27.365 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:27.457 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:27.666 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 196x196 at (433, 82)
+2025-12-09 10:24:27.666 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:27.810 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 196x196 at (433, 82)
+2025-12-09 10:24:27.810 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:27.812 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 112.91608457299886
+2025-12-09 10:24:27.958 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:28.165 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (439, 83)
+2025-12-09 10:24:28.165 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 41x41 at (356, 189)
+2025-12-09 10:24:28.165 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:28.260 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:28.474 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 185x185 at (442, 85)
+2025-12-09 10:24:28.474 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:28.566 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:28.769 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 189x189 at (440, 82)
+2025-12-09 10:24:28.769 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:28.858 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:29.075 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 191x191 at (437, 80)
+2025-12-09 10:24:29.075 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:29.243 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:29.448 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 192x192 at (425, 78)
+2025-12-09 10:24:29.448 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:29.555 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:29.757 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (438, 76)
+2025-12-09 10:24:29.757 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:29.892 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (438, 76)
+2025-12-09 10:24:29.892 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:29.894 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 121.69564834186932
+2025-12-09 10:24:30.035 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:30.234 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 197x197 at (434, 71)
+2025-12-09 10:24:30.234 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:30.360 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:30.556 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 196x196 at (435, 71)
+2025-12-09 10:24:30.556 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:30.649 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:30.844 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 196x196 at (426, 72)
+2025-12-09 10:24:30.844 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:30.964 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:31.181 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 197x197 at (388, 98)
+2025-12-09 10:24:31.181 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:31.273 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:31.466 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 205x205 at (366, 106)
+2025-12-09 10:24:31.466 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 49x49 at (541, 51)
+2025-12-09 10:24:31.466 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:31.578 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:31.737 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 207x207 at (365, 107)
+2025-12-09 10:24:31.737 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:31.872 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 207x207 at (365, 107)
+2025-12-09 10:24:31.872 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:31.874 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 9, Confidence: 105.66513528095956
+2025-12-09 10:24:31.970 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:32.172 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 205x205 at (370, 108)
+2025-12-09 10:24:32.172 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 50x50 at (540, 50)
+2025-12-09 10:24:32.172 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:32.262 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:32.438 [AWT-EventQueue-0] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:32.477 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 207x207 at (366, 108)
+2025-12-09 10:24:32.477 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:32.627 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:32.822 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 203x203 at (367, 112)
+2025-12-09 10:24:32.822 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 51x51 at (539, 50)
+2025-12-09 10:24:32.822 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:32.961 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:33.121 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 202x202 at (368, 113)
+2025-12-09 10:24:33.122 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:33.147 [AWT-EventQueue-0] DEBUG core.FaceRecognitionEngine - Valid face detected: 51x51 at (539, 50)
+2025-12-09 10:24:33.147 [AWT-EventQueue-0] DEBUG core.FaceRecognitionEngine - Valid face detected: 202x202 at (368, 113)
+2025-12-09 10:24:33.147 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:33.152 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Attempting to enroll user: kalaiy (ID: 927623BCS062)
+2025-12-09 10:24:33.153 [AWT-EventQueue-0] DEBUG core.FaceRecognitionEngine - Frame details: 640x480 pixels, 3 channels
+2025-12-09 10:24:33.277 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:33.326 [AWT-EventQueue-0] DEBUG core.FaceRecognitionEngine - Valid face detected: 206x206 at (367, 110)
+2025-12-09 10:24:33.326 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:33.327 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Using face region: 206x206 at (367, 110) for user: kalaiy
+2025-12-09 10:24:33.329 [AWT-EventQueue-0] DEBUG core.FaceRecognitionEngine - Face data size: 10000 bytes for user: kalaiy
+2025-12-09 10:24:33.366 [AWT-EventQueue-0] INFO  storage.DatabaseManager - User added: kalaiy with ID: 13
+2025-12-09 10:24:33.367 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Successfully saved user to database: kalaiy
+2025-12-09 10:24:33.367 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Added user to local cache: kalaiy (Cache size: 5)
+2025-12-09 10:24:33.373 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Successfully retrained model with 5 users
+2025-12-09 10:24:33.385 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Model saved to: data/lbph_model.yml
+2025-12-09 10:24:33.385 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Saved trained recognizer model to data/lbph_model.yml
+2025-12-09 10:24:33.385 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Successfully retrained model after enrolling user: kalaiy
+2025-12-09 10:24:33.386 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Successfully enrolled user: kalaiy (ID: 927623BCS062)
+2025-12-09 10:24:33.830 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 204x204 at (369, 108)
+2025-12-09 10:24:33.830 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:33.977 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:34.181 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 202x202 at (369, 110)
+2025-12-09 10:24:34.181 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:34.332 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 202x202 at (369, 110)
+2025-12-09 10:24:34.332 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:34.334 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 54.198951943567344
+2025-12-09 10:24:34.348 [Preview-Thread] INFO  storage.DatabaseManager - User updated: kalaiy
+2025-12-09 10:24:34.443 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:34.641 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 204x204 at (366, 114)
+2025-12-09 10:24:34.641 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:34.771 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:34.991 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 206x206 at (365, 116)
+2025-12-09 10:24:34.991 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:35.083 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:35.278 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 200x200 at (367, 119)
+2025-12-09 10:24:35.278 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:35.448 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:35.622 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 202x202 at (365, 120)
+2025-12-09 10:24:35.622 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:35.763 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:35.980 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 201x201 at (366, 121)
+2025-12-09 10:24:35.980 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:36.070 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:36.285 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 203x203 at (364, 118)
+2025-12-09 10:24:36.285 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:36.451 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 203x203 at (364, 118)
+2025-12-09 10:24:36.451 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:36.453 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 58.74049056377647
+2025-12-09 10:24:36.459 [Preview-Thread] INFO  storage.DatabaseManager - User updated: kalaiy
+2025-12-09 10:24:36.565 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:36.777 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 201x201 at (366, 113)
+2025-12-09 10:24:36.777 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:36.868 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:37.076 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 202x202 at (367, 106)
+2025-12-09 10:24:37.076 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:37.172 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:37.371 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 202x202 at (368, 98)
+2025-12-09 10:24:37.371 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:37.572 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:37.786 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 198x198 at (371, 95)
+2025-12-09 10:24:37.786 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:37.969 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:38.181 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 201x201 at (366, 92)
+2025-12-09 10:24:38.181 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:38.371 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:38.569 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 42x42 at (153, 234)
+2025-12-09 10:24:38.569 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 192x192 at (377, 66)
+2025-12-09 10:24:38.569 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:38.710 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 42x42 at (153, 234)
+2025-12-09 10:24:38.710 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 192x192 at (377, 66)
+2025-12-09 10:24:38.710 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:38.712 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 104.5404940099423
+2025-12-09 10:24:38.839 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:39.033 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 191x191 at (368, 51)
+2025-12-09 10:24:39.033 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:39.171 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:39.359 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (375, 79)
+2025-12-09 10:24:39.359 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:39.573 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:39.726 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 51x51 at (114, 395)
+2025-12-09 10:24:39.726 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (379, 81)
+2025-12-09 10:24:39.726 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:40.007 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:40.182 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 184x184 at (379, 89)
+2025-12-09 10:24:40.182 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:40.370 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:40.573 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 196x196 at (363, 100)
+2025-12-09 10:24:40.574 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:40.774 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:40.958 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 198x198 at (362, 106)
+2025-12-09 10:24:40.958 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:41.097 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 198x198 at (362, 106)
+2025-12-09 10:24:41.097 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:41.099 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 71.03693134429851
+2025-12-09 10:24:41.258 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:41.431 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 193x193 at (376, 98)
+2025-12-09 10:24:41.431 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:41.571 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:41.761 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 189x189 at (387, 91)
+2025-12-09 10:24:41.761 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:41.973 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:42.162 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 194x194 at (372, 98)
+2025-12-09 10:24:42.162 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (276, 196)
+2025-12-09 10:24:42.162 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:42.371 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:42.572 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 192x192 at (379, 97)
+2025-12-09 10:24:42.573 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:42.773 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:42.984 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 184x184 at (397, 91)
+2025-12-09 10:24:42.984 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:43.187 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:43.385 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (411, 81)
+2025-12-09 10:24:43.385 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:43.531 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (411, 81)
+2025-12-09 10:24:43.531 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:43.533 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 99.36553144417012
+2025-12-09 10:24:43.652 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:43.845 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (427, 72)
+2025-12-09 10:24:43.845 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (276, 194)
+2025-12-09 10:24:43.845 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:43.988 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:44.158 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (434, 74)
+2025-12-09 10:24:44.159 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:44.387 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:44.574 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 184x184 at (434, 80)
+2025-12-09 10:24:44.575 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:44.792 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:44.981 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 192x192 at (427, 78)
+2025-12-09 10:24:44.981 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 21x21
+2025-12-09 10:24:44.981 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:45.188 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:45.394 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 189x189 at (437, 75)
+2025-12-09 10:24:45.394 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:45.530 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:45.708 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 43x43 at (277, 308)
+2025-12-09 10:24:45.708 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 23x23
+2025-12-09 10:24:45.709 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 193x193 at (426, 75)
+2025-12-09 10:24:45.709 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:45.841 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 43x43 at (277, 308)
+2025-12-09 10:24:45.841 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 193x193 at (426, 75)
+2025-12-09 10:24:45.841 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 23x23
+2025-12-09 10:24:45.841 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:45.843 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 112.88365713620263
+2025-12-09 10:24:45.936 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:46.090 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 188x188 at (427, 78)
+2025-12-09 10:24:46.090 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:46.183 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:46.366 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 187x187 at (429, 80)
+2025-12-09 10:24:46.366 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 22x22
+2025-12-09 10:24:46.366 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:46.518 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:46.694 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 194x194 at (390, 80)
+2025-12-09 10:24:46.695 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:46.786 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:46.948 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 194x194 at (381, 81)
+2025-12-09 10:24:46.948 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:47.046 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:47.194 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 192x192 at (384, 87)
+2025-12-09 10:24:47.194 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:47.317 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:47.470 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (390, 87)
+2025-12-09 10:24:47.470 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:47.610 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (390, 87)
+2025-12-09 10:24:47.611 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:47.612 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 82.16285985571773
+2025-12-09 10:24:47.723 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:47.897 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 189x189 at (396, 85)
+2025-12-09 10:24:47.897 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:48.053 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:48.213 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 184x184 at (401, 87)
+2025-12-09 10:24:48.213 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:48.324 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:48.472 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 187x187 at (404, 84)
+2025-12-09 10:24:48.472 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:48.563 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:48.729 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (403, 83)
+2025-12-09 10:24:48.729 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (276, 195)
+2025-12-09 10:24:48.729 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:48.852 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:49.006 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (399, 80)
+2025-12-09 10:24:49.006 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 31x31 at (276, 195)
+2025-12-09 10:24:49.007 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:49.128 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:49.301 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 193x193 at (389, 79)
+2025-12-09 10:24:49.301 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:49.449 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 193x193 at (389, 79)
+2025-12-09 10:24:49.449 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:49.451 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 87.78811369341007
+2025-12-09 10:24:49.543 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:49.716 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 187x187 at (389, 85)
+2025-12-09 10:24:49.716 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:49.863 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:50.031 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (388, 87)
+2025-12-09 10:24:50.031 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:50.125 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:50.296 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 188x188 at (398, 83)
+2025-12-09 10:24:50.296 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:50.450 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:50.649 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (410, 81)
+2025-12-09 10:24:50.649 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:50.738 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:50.910 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 182x182 at (409, 88)
+2025-12-09 10:24:50.910 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:51.058 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:51.213 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 178x178 at (410, 91)
+2025-12-09 10:24:51.213 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:51.347 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 178x178 at (410, 91)
+2025-12-09 10:24:51.347 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:51.350 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 93.26210235446136
+2025-12-09 10:24:51.457 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:51.601 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 184x184 at (419, 82)
+2025-12-09 10:24:51.601 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:51.733 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:51.909 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 185x185 at (426, 81)
+2025-12-09 10:24:51.909 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:52.054 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:52.222 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 183x183 at (425, 84)
+2025-12-09 10:24:52.224 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 22x22
+2025-12-09 10:24:52.224 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:52.327 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:52.499 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 183x183 at (422, 85)
+2025-12-09 10:24:52.500 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:52.590 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:52.778 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (423, 83)
+2025-12-09 10:24:52.778 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:52.934 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:53.138 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 183x183 at (428, 82)
+2025-12-09 10:24:53.138 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:53.273 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 183x183 at (428, 82)
+2025-12-09 10:24:53.274 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:53.276 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 106.48272752615067
+2025-12-09 10:24:53.366 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:53.556 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 185x185 at (429, 82)
+2025-12-09 10:24:53.556 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 22x22
+2025-12-09 10:24:53.556 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:53.668 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:53.876 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 180x180 at (434, 84)
+2025-12-09 10:24:53.876 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:53.969 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:54.158 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 183x183 at (431, 82)
+2025-12-09 10:24:54.159 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:54.259 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:54.432 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 185x185 at (433, 82)
+2025-12-09 10:24:54.432 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:54.534 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:54.725 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 181x181 at (433, 85)
+2025-12-09 10:24:54.725 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:54.868 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:55.078 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (425, 83)
+2025-12-09 10:24:55.078 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:55.219 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (425, 83)
+2025-12-09 10:24:55.220 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:55.221 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 105.48878937920836
+2025-12-09 10:24:55.334 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:55.524 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 185x185 at (432, 83)
+2025-12-09 10:24:55.525 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 21x21
+2025-12-09 10:24:55.525 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:55.667 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:55.870 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 184x184 at (432, 82)
+2025-12-09 10:24:55.871 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 23x23
+2025-12-09 10:24:55.871 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:55.962 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:56.162 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 184x184 at (431, 83)
+2025-12-09 10:24:56.162 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:56.260 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:56.464 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 188x188 at (429, 86)
+2025-12-09 10:24:56.464 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 21x21
+2025-12-09 10:24:56.464 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:56.553 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:56.750 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 188x188 at (418, 84)
+2025-12-09 10:24:56.751 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 21x21
+2025-12-09 10:24:56.751 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:56.868 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:57.074 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 188x188 at (405, 91)
+2025-12-09 10:24:57.074 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:57.216 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 188x188 at (405, 91)
+2025-12-09 10:24:57.216 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:57.217 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 87.51784783579272
+2025-12-09 10:24:57.334 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:57.537 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (406, 95)
+2025-12-09 10:24:57.537 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (276, 196)
+2025-12-09 10:24:57.537 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:57.668 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:57.874 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 187x187 at (409, 93)
+2025-12-09 10:24:57.874 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:57.966 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:58.169 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 186x186 at (410, 91)
+2025-12-09 10:24:58.169 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 35x35 at (275, 195)
+2025-12-09 10:24:58.169 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:58.264 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:58.469 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 181x181 at (422, 93)
+2025-12-09 10:24:58.469 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:58.561 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:58.763 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 183x183 at (426, 82)
+2025-12-09 10:24:58.763 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 23x23
+2025-12-09 10:24:58.763 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:58.866 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:59.071 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 180x180 at (413, 82)
+2025-12-09 10:24:59.071 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 22x22
+2025-12-09 10:24:59.071 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:59.231 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 180x180 at (413, 82)
+2025-12-09 10:24:59.231 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Rejected very small face: 22x22
+2025-12-09 10:24:59.231 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:59.232 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 99.1862141337768
+2025-12-09 10:24:59.332 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:59.540 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 183x183 at (394, 92)
+2025-12-09 10:24:59.540 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:24:59.667 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:24:59.877 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 191x191 at (372, 105)
+2025-12-09 10:24:59.878 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (274, 194)
+2025-12-09 10:24:59.878 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:24:59.968 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:25:00.154 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 190x190 at (374, 108)
+2025-12-09 10:25:00.154 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 32x32 at (276, 196)
+2025-12-09 10:25:00.154 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:25:00.275 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:25:00.475 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 187x187 at (381, 109)
+2025-12-09 10:25:00.475 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (274, 194)
+2025-12-09 10:25:00.475 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:25:00.566 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:25:00.774 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 187x187 at (390, 101)
+2025-12-09 10:25:00.774 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 34x34 at (274, 194)
+2025-12-09 10:25:00.774 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:25:00.869 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:25:01.084 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 189x189 at (396, 95)
+2025-12-09 10:25:01.084 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 33x33 at (275, 195)
+2025-12-09 10:25:01.084 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:25:01.249 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 189x189 at (396, 95)
+2025-12-09 10:25:01.249 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Valid face detected: 33x33 at (275, 195)
+2025-12-09 10:25:01.249 [Preview-Thread] INFO  core.FaceRecognitionEngine - Detected 2 valid faces in image (640x480 pixels)
+2025-12-09 10:25:01.251 [Preview-Thread] DEBUG core.FaceRecognitionEngine - Recognition result - Label: 13, Confidence: 79.28525696337486
+2025-12-09 10:25:01.266 [AWT-EventQueue-0] DEBUG core.FaceRecognitionEngine - Successfully captured frame: 640x480
+2025-12-09 10:25:01.422 [AWT-EventQueue-0] DEBUG core.FaceRecognitionEngine - Valid face detected: 189x189 at (393, 94)
+2025-12-09 10:25:01.422 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Detected 1 valid faces in image (640x480 pixels)
+2025-12-09 10:25:01.433 [AWT-EventQueue-0] INFO  storage.DatabaseManager - Marked attendance for kalaiy (927623BCS062).
+2025-12-09 10:25:52.421 [AWT-EventQueue-0] INFO  storage.DatabaseManager - Approved attendance id=32
+2025-12-09 10:26:01.898 [AWT-EventQueue-0] INFO  storage.DatabaseManager - Approved attendance id=32
+2025-12-09 10:26:19.177 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Cleaning up FaceRecognitionEngine resources...
+2025-12-09 10:26:19.814 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - Webcam released successfully
+2025-12-09 10:26:19.815 [AWT-EventQueue-0] INFO  core.FaceRecognitionEngine - FaceRecognitionEngine cleanup completed
+2025-12-09 10:26:19.863 [AWT-EventQueue-0] INFO  storage.DatabaseManager - Database connection closed

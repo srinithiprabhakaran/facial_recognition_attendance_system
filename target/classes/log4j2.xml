@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    
+    <!-- Properties -->
+    <Properties>
+        <Property name="LOG_PATTERN">%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n</Property>
+        <Property name="LOG_FILE">logs/facialrecognizationattendancesystem.log</Property>
+    </Properties>
+    
+    <!-- Appenders -->
+    <Appenders>
+        
+        <!-- Console Appender -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+            <ThresholdFilter level="INFO" onMatch="ACCEPT" onMismatch="DENY"/>
+        </Console>
+        
+        <!-- File Appender -->
+        <File name="FileAppender" fileName="${LOG_FILE}">
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+        </File>
+        
+        <!-- Rolling File Appender -->
+        <RollingFile name="RollingFileAppender" 
+                 fileName="logs/rolling-facialrecognizationattendancesystem.log" 
+                 filePattern="logs/facialrecognizationattendancesystem-%d{yyyy-MM-dd}-%i.log.gz">
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="30"/>
+        </RollingFile>
+        
+        <!-- Security Log Appender -->
+        <File name="SecurityAppender" fileName="logs/security.log">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss.SSS} [SECURITY] %msg%n"/>
+        </File>
+        
+    </Appenders>
+    
+    <!-- Loggers -->
+    <Loggers>
+        
+        <!-- Application Loggers -->
+        <Logger name="core" level="DEBUG" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="RollingFileAppender"/>
+        </Logger>
+        
+        <Logger name="ui" level="INFO" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="RollingFileAppender"/>
+        </Logger>
+        
+        <Logger name="security" level="INFO" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="RollingFileAppender"/>
+            <AppenderRef ref="SecurityAppender"/>
+        </Logger>
+        
+        <Logger name="storage" level="INFO" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="RollingFileAppender"/>
+        </Logger>
+        
+        <!-- Third-party Libraries -->
+        <Logger name="org.bytedeco" level="WARN" additivity="false">
+            <AppenderRef ref="RollingFileAppender"/>
+        </Logger>
+        
+        <Logger name="com.github.sarxos" level="WARN" additivity="false">
+            <AppenderRef ref="RollingFileAppender"/>
+        </Logger>
+        
+        <!-- SQLite -->
+        <Logger name="org.sqlite" level="WARN" additivity="false">
+            <AppenderRef ref="RollingFileAppender"/>
+        </Logger>
+        
+        <!-- Root Logger -->
+        <Root level="INFO">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="RollingFileAppender"/>
+        </Root>
+        
+    </Loggers>
+    
+</Configuration>

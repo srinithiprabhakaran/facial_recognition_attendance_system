@@ -1,0 +1,159 @@
+# .gitignore for FacialRecognizationAttendanceSystem
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+logs/
+*.log.*
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+!lib/*.jar
+!dist/**/*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.tmp
+*.temp
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# Database files (keep sample database)
+*.db-journal
+*.db-wal
+*.db-shm
+
+# OpenCV temporary files
+*.xml~
+*.yml~
+
+# Face template files (security - don't commit real templates)
+src/main/resources/templates/*.jpg
+src/main/resources/templates/*.png
+src/main/resources/templates/*.bmp
+!src/main/resources/templates/.gitkeep
+
+# Security keys and certificates
+*.key
+*.crt
+*.pem
+*.p12
+*.keystore
+
+# Environment and configuration files with secrets
+.env
+config.properties
+secrets.properties
+
+# Test output
+test-output/
+screenshots/
+*.png
+*.jpg
+*.gif
+!docs/screenshots/*
+!README_assets/*
+
+# Distribution files (these are generated)
+dist/
+releases/
+installer/
+
+# Native library specifics
+lib/opencv_*
+!lib/opencv_java4120.dll
+!lib/openblas.dll
+!lib/openblas.lib
+
+# Application specific
+facialrecognizationattendancesystem.db.backup*
+face_templates_backup/

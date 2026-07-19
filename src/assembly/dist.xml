@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assembly xmlns="http://maven.apache.org/ASSEMBLY/2.1.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/ASSEMBLY/2.1.0 
+          http://maven.apache.org/xsd/assembly-2.1.0.xsd">
+    <id>dist</id>
+    <formats>
+        <format>zip</format>
+        <format>tar.gz</format>
+    </formats>
+    <includeBaseDirectory>true</includeBaseDirectory>
+    <baseDirectory>facialrecognizationattendancesystem-${project.version}</baseDirectory>
+
+    <files>
+        <!-- Main JAR -->
+        <file>
+            <source>target/facialrecognizationattendancesystem-${project.version}.jar</source>
+            <outputDirectory>.</outputDirectory>
+        </file>
+        
+        <!-- Launcher Scripts -->
+        <file>
+            <source>run.bat</source>
+            <outputDirectory>.</outputDirectory>
+        </file>
+        <file>
+            <source>run.sh</source>
+            <outputDirectory>.</outputDirectory>
+            <fileMode>0755</fileMode>
+        </file>
+        <file>
+            <source>run-direct-javafx.bat</source>
+            <outputDirectory>.</outputDirectory>
+        </file>
+        
+        <!-- Database -->
+        <file>
+            <source>facialrecognizationattendancesystem.db</source>
+            <outputDirectory>.</outputDirectory>
+        </file>
+        
+        <!-- Documentation -->
+        <file>
+            <source>README.md</source>
+            <outputDirectory>.</outputDirectory>
+        </file>
+        <file>
+            <source>QUICK_START.md</source>
+            <outputDirectory>.</outputDirectory>
+        </file>
+        <file>
+            <source>SETUP.md</source>
+            <outputDirectory>.</outputDirectory>
+        </file>
+        <file>
+            <source>PROJECT_SUMMARY.md</source>
+            <outputDirectory>.</outputDirectory>
+        </file>
+    </files>
+
+    <fileSets>
+        <!-- Native Libraries -->
+        <fileSet>
+            <directory>lib</directory>
+            <outputDirectory>lib</outputDirectory>
+            <includes>
+                <include>**/*</include>
+            </includes>
+        </fileSet>
+        
+        <!-- Logs Directory -->
+        <fileSet>
+            <directory>logs</directory>
+            <outputDirectory>logs</outputDirectory>
+            <includes>
+                <include>*.log</include>
+            </includes>
+        </fileSet>
+        
+        <!-- Resources -->
+        <fileSet>
+            <directory>src/main/resources</directory>
+            <outputDirectory>resources</outputDirectory>
+            <excludes>
+                <exclude>**/*.class</exclude>
+            </excludes>
+        </fileSet>
+    </fileSets>
+</assembly>
